@@ -6,7 +6,10 @@
 -->
 
 <div align="center">
-  <img src="./assets/banner.svg" alt="LuKi gacha-style summon banner: SSR anime coder card with a tipsy cat goddess mascot" width="100%" />
+  <picture>
+    <source srcset="./assets/banner.webp" type="image/webp" />
+    <img src="./assets/banner-base.jpg" alt="Animated banner: Miku Nakano-style anime girl among blue hydrangeas with drifting petals and sparkles" width="100%" />
+  </picture>
   <br />
   <a href="https://github.com/lusieakiquata">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&amp;weight=500&amp;size=20&amp;duration=3500&amp;pause=1100&amp;color=B59BFF&amp;center=true&amp;vCenter=true&amp;width=760&amp;height=58&amp;lines=Hello%2C+world!+I%27m+LuKi.;C%2B%2B+%7C+DSA+%7C+Competitive+Programming;Learning+to+build+better+software." alt="Typing animation about LuKi" />

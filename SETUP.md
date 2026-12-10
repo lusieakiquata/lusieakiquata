@@ -52,7 +52,7 @@ Workflow tự chạy khoảng 09:17 sáng giờ Việt Nam mỗi ngày (GitHub c
 
 ## 4) Tùy biến
 
-- Banner: sửa trực tiếp `assets/banner.svg`. Có thể mở bằng trình duyệt để xem; chỉ dùng font hệ thống, không cần tải font.
+- Banner: ảnh động `assets/banner.webp` (fallback tĩnh `assets/banner-base.jpg`). Ảnh được sinh từ ảnh gốc bằng `python scripts/banner_anim.py` (cần Pillow); muốn đổi ảnh thì thay `assets/banner-base.jpg` rồi chạy lại script. `assets/banner.svg` cũ vẫn còn nhưng không còn dùng trong README.
 - Dòng chữ tự gõ: tìm `readme-typing-svg.demolab.com` trong `README.md`, sửa tham số `lines=`. Mỗi dòng được ngăn bằng `;`.
 - Màu: đen `#0B1020`, xanh `#80C7FF`, tím `#B59BFF`, hồng `#FF96C8`.
 - Dự án: thay các hàng ở bảng **Selected Quests**.
