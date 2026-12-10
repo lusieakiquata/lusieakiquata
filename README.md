@@ -53,17 +53,14 @@ struct LuKi {
 | [**YT Lite**](https://github.com/lusieakiquata/yt-lite) | A featherweight YouTube Music + YouTube desktop app with seek-based ad skipping. | `Rust` · `Tauri` · `WebView2` |
 | [**Python-RPG-OOP**](https://github.com/lusieakiquata/Python-RPG-OOP) | A console role-playing game exploring object-oriented design. | `Python` · `OOP` |
 | [**LuKi**](https://github.com/lusieakiquata/LuKi) | My NeetCode problem submissions and algorithm practice. | `C++` · `DSA` |
-| **QLTK** <sub>private</sub> | A desktop account manager for game accounts with CSV storage. | `Python` · `Tkinter` |
+| [**QLTK**](https://github.com/lusieakiquata/QLTK) | A desktop account manager for game accounts with CSV storage. | `Python` · `Tkinter` |
 
 ### ✦ Developer Dashboard
 
-<details>
-<summary>Show GitHub statistics</summary>
-<br />
+<!-- Regenerated daily by .github/workflows/stats.yml — no third-party image services. -->
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=lusieakiquata&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0B1020&amp;title_color=FF96C8&amp;text_color=CAD8FF&amp;icon_color=80C7FF&amp;rank_icon=github" alt="LuKi GitHub statistics" />
+  <img src="./assets/stats.svg" alt="LuKi GitHub dashboard: public repositories, stars, commits in the last year, followers and top languages" width="100%" />
 </div>
-</details>
 
 ### ✦ Contribution Snake
 

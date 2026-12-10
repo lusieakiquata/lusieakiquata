@@ -1,0 +1,30 @@
+name: Generate Anime Coder Snake
+
+on:
+  schedule:
+    - cron: "17 2 * * *"
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - ".github/workflows/snake.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/snake-light.svg?color_snake=#B59BFF&color_dots=#EBEDF0,#D6DCF5,#AEB9E8,#80C7FF,#FF96C8
+            dist/snake-dark.svg?color_snake=#FF96C8&color_dots=#171B36,#1E2447,#2A3157,#80C7FF,#B59BFF
+      - uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
