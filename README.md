@@ -50,8 +50,10 @@ struct LuKi {
 
 | Project | Description | Stack |
 |:--|:--|:--|
+| [**YT Lite**](https://github.com/lusieakiquata/yt-lite) | A featherweight YouTube Music + YouTube desktop app with seek-based ad skipping. | `Rust` · `Tauri` · `WebView2` |
 | [**Python-RPG-OOP**](https://github.com/lusieakiquata/Python-RPG-OOP) | A console role-playing game exploring object-oriented design. | `Python` · `OOP` |
 | [**LuKi**](https://github.com/lusieakiquata/LuKi) | My NeetCode problem submissions and algorithm practice. | `C++` · `DSA` |
+| **QLTK** <sub>private</sub> | A desktop account manager for game accounts with CSV storage. | `Python` · `Tkinter` |
 
 ### ✦ Developer Dashboard
 
