@@ -8,7 +8,7 @@
 <div align="center">
   <picture>
     <source srcset="./assets/banner.webp" type="image/webp" />
-    <img src="./assets/banner-base.jpg" alt="Animated banner: Miku Nakano-style anime girl among blue hydrangeas with drifting petals and sparkles" width="100%" />
+    <img src="./assets/banner-base.jpg" alt="Animated banner: Miku Nakano among blue hydrangeas" width="100%" />
   </picture>
   <br />
   <a href="https://github.com/lusieakiquata">
