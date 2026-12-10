@@ -102,12 +102,12 @@ def main():
     x = 64
     for name, count in top_langs:
         label = f"{name} · {count}"
-        chip_width = 26 + len(label) * 8
+        chip_width = 36 + len(label) * 8
         chips.append(
             f'<g transform="translate({x}, 208)">'
             f'<rect width="{chip_width}" height="30" rx="15" fill="#171B36" stroke="#2A3157"/>'
-            f'<circle cx="15" cy="15" r="4" fill="#80C7FF"/>'
-            f'<text x="{18}" y="20" fill="#CAD8FF" font-size="12">{esc(label)}</text>'
+            f'<circle cx="14" cy="15" r="4" fill="#80C7FF"/>'
+            f'<text x="26" y="20" fill="#CAD8FF" font-size="12">{esc(label)}</text>'
             f"</g>"
         )
         x += chip_width + 10
