@@ -25,13 +25,13 @@ cd lusieakiquata
 **Sao chép 3 mục** từ thư mục vừa giải nén vào thư mục `lusieakiquata`:
 
 - `README.md` (ghi đè README ban đầu),
-- `assets/banner.svg`,
+- `assets/banner-2.webp` và `assets/banner-base.jpg`,
 - `.github/workflows/snake.yml`.
 
 Sau đó:
 
 ```bash
-git add README.md assets/banner.svg .github/workflows/snake.yml
+git add README.md assets .github/workflows/snake.yml
 git commit -m "style: add LuKi anime coder profile"
 git push origin main
 ```
@@ -52,7 +52,7 @@ Workflow tự chạy khoảng 09:17 sáng giờ Việt Nam mỗi ngày (GitHub c
 
 ## 4) Tùy biến
 
-- Banner: ảnh động `assets/banner.webp` (792×340, 50 khung, 5 giây, lặp vô hạn) với fallback tĩnh `assets/banner-base.jpg` (khung hình đầu). README dùng `<picture>` để chọn WebP; muốn đổi banner thì thay `assets/banner.webp` bằng file động khác cùng tên và cập nhật ảnh fallback.
+- Banner: ảnh động `assets/banner-2.webp` (~1.2MB, 792×340, 50 khung, 5 giây, lặp vô hạn) với fallback tĩnh `assets/banner-base.jpg` (khung hình đầu). README dùng `<picture>` để chọn WebP; khi đổi banner, dùng tên file mới (ví dụ `banner-3.webp`) để tránh cache CDN của GitHub và cập nhật ảnh fallback.
 - Dòng chữ tự gõ: tìm `readme-typing-svg.demolab.com` trong `README.md`, sửa tham số `lines=`. Mỗi dòng được ngăn bằng `;`.
 - Màu: đen `#0B1020`, xanh `#80C7FF`, tím `#B59BFF`, hồng `#FF96C8`.
 - Dự án: thay các hàng ở bảng **Selected Quests**.
@@ -60,7 +60,7 @@ Workflow tự chạy khoảng 09:17 sáng giờ Việt Nam mỗi ngày (GitHub c
 
 ## 5) Kiểm tra / xử lý lỗi
 
-- **Banner không hiện:** kiểm tra đúng tên `assets/banner.svg` (phân biệt hoa thường).
+- **Banner không hiện / vẫn là ảnh cũ:** kiểm tra đúng tên file trong `README.md` (phân biệt hoa thường); nếu vừa thay ảnh, đổi sang tên file mới vì CDN của GitHub có thể giữ bản cũ vài phút.
 - **Snake bị ảnh lỗi:** chạy Action lần đầu; kiểm tra nhánh `output` và hai file SVG đã được đẩy lên.
 - **GitHub Stats bị lỗi:** đây là ảnh tải từ bên thứ ba, có lúc gặp giới hạn lượt truy cập. Phần này được để trong `details` và có thể xóa hoàn toàn mà không ảnh hưởng các phần còn lại.
 - **Typing không chạy:** mở URL ảnh trực tiếp xem dịch vụ đang hoạt động; animation có thể bị ảnh hưởng bởi chế độ giảm chuyển động/trình duyệt.
