@@ -7,7 +7,7 @@
 
 <div align="center">
   <picture>
-    <source srcset="./assets/banner.webp?v=2" type="image/webp" />
+    <source srcset="./assets/banner-2.webp" type="image/webp" />
     <img src="./assets/banner-base.jpg?v=2" alt="Animated banner: Miku Nakano among blue hydrangeas" width="100%" />
   </picture>
   <br />
