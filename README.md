@@ -65,6 +65,18 @@ struct LuKi {
   <img src="./assets/stats.svg" alt="LuKi GitHub dashboard: public repositories, stars, commits in the last year, followers and top languages" width="100%" />
 </div>
 
+### ✦ GitHub Analytics
+
+<div align="center">
+  <p>
+    <img height="160" src="https://github-readme-stats.vercel.app/api?username=lusieakiquata&amp;show_icons=true&amp;bg_color=171B36&amp;border_color=3E436D&amp;border_radius=10&amp;title_color=80C7FF&amp;icon_color=B59BFF&amp;text_color=E6EDF3&amp;ring_color=80C7FF" alt="LuKi's GitHub Stats" />
+    <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=lusieakiquata&amp;layout=compact&amp;langs_count=6&amp;bg_color=171B36&amp;border_color=3E436D&amp;border_radius=10&amp;title_color=B59BFF&amp;text_color=E6EDF3" alt="Most Used Languages" />
+  </p>
+  <p>
+    <img src="https://streak-stats.demolab.com/?user=lusieakiquata&amp;background=171B36&amp;border=3E436D&amp;stroke=C9D1D9&amp;ring=80C7FF&amp;fire=FF96C8&amp;currStreakNum=FFFFFF&amp;sideNums=80C7FF&amp;currStreakLabel=B59BFF&amp;sideLabels=E6EDF3&amp;dates=9AA5CE&amp;border_radius=10" alt="LuKi's GitHub Streak" />
+  </p>
+</div>
+
 ### ✦ Contribution Snake
 
 <!-- Snake appears after .github/workflows/snake.yml successfully runs once. -->
